@@ -617,8 +617,8 @@
 0.0.0.0 deutschekredit-finanz.com # 2023-09-05
 0.0.0.0 emexep.com # 2023-09-05
 0.0.0.0 esptrader.co # 2023-09-05
-0.0.0.0 first-investcapital.com # 2023-09-05
 0.0.0.0 Fi­noa.ag # 2023-09-05
+0.0.0.0 first-investcapital.com # 2023-09-05
 0.0.0.0 for­texs.com # 2023-09-05
 0.0.0.0 ga-te.top # 2023-09-05
 0.0.0.0 immediate-momentum.com # 2023-09-05
@@ -8041,7 +8041,6 @@
 0.0.0.0 adidas.us.com # 2023-01-20
 0.0.0.0 euronicsxxlonline.de # 2023-01-20
 0.0.0.0 neuewohnaccessoires.de # 2023-01-20
-0.0.0.0 oranza.de # 2023-01-20
 0.0.0.0 tonedo.de # 2023-01-20
 0.0.0.0 energieholzpellets.com # 2023-01-23
 0.0.0.0 gamesstudionuernberg.com # 2023-01-23
@@ -30412,6 +30411,7 @@
 0.0.0.0 holidays.lathelyc.shop # 2026-12-23
 0.0.0.0 pistenlotse.eu # 2026-12-23
 0.0.0.0 rollweg.com # 2026-12-23
+0.0.0.0 oranza.de # 2026-12-24
 
 # Problematische Shops
 0.0.0.0 floryday.com # 2019-09-10
@@ -38785,9 +38785,11 @@
 0.0.0.0 atvinted.wswheel.com # 2026-12-14
 0.0.0.0 wko.at-ooe.com # 2026-12-16
 0.0.0.0 gartenneu.com # 2026-12-17
-0.0.0.0 vitalwelt-apotheken.de:80 # 2026-12-17
 0.0.0.0 gvcertat.com # 2026-12-21
 0.0.0.0 finanzonline-bmf-gv.st # 2026-12-23
+0.0.0.0 elasticky.shop # 2026-12-24
+0.0.0.0 gastroausrustung.com # 2026-12-24
+0.0.0.0 vitalwelt-apotheken.de:80 # 2026-12-24
 
 # Abo-Fallen
 0.0.0.0 gamecityz.com # 2022-01-02
