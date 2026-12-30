@@ -2039,6 +2039,10 @@
 0.0.0.0 hainringonline.de # 2026-12-23
 0.0.0.0 meinennsbrunn.at # 2026-12-23
 0.0.0.0 meinhainring.de # 2026-12-23
+0.0.0.0 chestnutperch.media # 2026-12-28
+0.0.0.0 ennsbrunn.at # 2026-12-28
+0.0.0.0 servicevrbdat.com # 2026-12-28
+0.0.0.0 truly9-labore37.cfd # 2026-12-28
 
 # Betrügerische Shops
 0.0.0.0 valepina.de # 2021-01-12
@@ -30412,6 +30416,21 @@
 0.0.0.0 pistenlotse.eu # 2026-12-23
 0.0.0.0 rollweg.com # 2026-12-23
 0.0.0.0 oranza.de # 2026-12-24
+0.0.0.0 ambientehaus.com # 2026-12-28
+0.0.0.0 auto-kaution.de # 2026-12-28
+0.0.0.0 blumchemie.com # 2026-12-28
+0.0.0.0 campmodekranzideen.com # 2026-12-28
+0.0.0.0 eu-nylora.rest # 2026-12-28
+0.0.0.0 hortapalo.com # 2026-12-28
+0.0.0.0 kuebelwelt.com # 2026-12-28
+0.0.0.0 lariven.co.uk # 2026-12-28
+0.0.0.0 manda24.com # 2026-12-28
+0.0.0.0 modelllok.com # 2026-12-28
+0.0.0.0 norveta-outlet.com # 2026-12-28
+0.0.0.0 outdoorstil.com # 2026-12-28
+0.0.0.0 reinhard-hofegger.at # 2026-12-28
+0.0.0.0 silbarkrift.com # 2026-12-28
+0.0.0.0 wzcmmnxr.shop # 2026-12-28
 
 # Problematische Shops
 0.0.0.0 floryday.com # 2019-09-10
@@ -38478,6 +38497,15 @@
 0.0.0.0 get-nervexa.com # 2026-12-23
 0.0.0.0 nervexa.eu # 2026-12-23
 0.0.0.0 nesko.shop # 2026-12-23
+0.0.0.0 alysstimber.eu.cc # 2026-12-28
+0.0.0.0 breuer-fashion.de # 2026-12-28
+0.0.0.0 helvia-shop.com # 2026-12-28
+0.0.0.0 joliecloth.com # 2026-12-28
+0.0.0.0 klopfteufel.shop # 2026-12-28
+0.0.0.0 luxarva.de # 2026-12-28
+0.0.0.0 pfotalia.de # 2026-12-28
+0.0.0.0 vectometa.com # 2026-12-28
+0.0.0.0 westfeldberlin.com # 2026-12-28
 
 # Automatisierte Warnungen
 0.0.0.0 advancedsolutionsdisplay.com # 2025-10-30
@@ -39896,6 +39924,8 @@
 0.0.0.0 schleswigholstein.org # 2026-12-17
 0.0.0.0 umamitravel.com # 2026-12-21
 0.0.0.0 jointhevibe.online # 2026-12-23
+0.0.0.0 chaletwelt.com # 2026-12-28
+0.0.0.0 eurorest.net # 2026-12-28
 
 # Anwaltskanzleien
 0.0.0.0 folger-kollegen.com # 2025-11-04
@@ -39979,7 +40009,6 @@
 0.0.0.0 westmeier-ra.net # 2026-03-24
 0.0.0.0 stengelra.com # 2026-03-26
 0.0.0.0 bachmann-kanzlei.de # 2026-03-30
-0.0.0.0 mtr-legal.net # 2026-03-30
 0.0.0.0 anwalt-rieger.de # 2026-04-01
 0.0.0.0 ra-rick.de # 2026-04-07
 0.0.0.0 rw-insolvenzverwaltung.de # 2026-04-07
@@ -40146,6 +40175,8 @@
 0.0.0.0 crimelawyer.de # 2026-12-21
 0.0.0.0 kanzlei-wesseloh.com # 2026-12-21
 0.0.0.0 kanzlei-rinke.net # 2026-12-22
+0.0.0.0 rechtsbotschaft.de # 2026-12-28
+0.0.0.0 wpsg-experts.de # 2026-12-28
 
 # Speditionen
 0.0.0.0 daniadirectlogs.com # 2021-01-11
