@@ -2043,6 +2043,7 @@
 0.0.0.0 ennsbrunn.at # 2026-12-28
 0.0.0.0 servicevrbdat.com # 2026-12-28
 0.0.0.0 truly9-labore37.cfd # 2026-12-28
+0.0.0.0 botxgrok.com # 2026-12-29
 
 # Betrügerische Shops
 0.0.0.0 valepina.de # 2021-01-12
@@ -28437,7 +28438,6 @@
 0.0.0.0 hilcurt.com # 2026-11-04
 0.0.0.0 hilfsmittelspeziilistin.com # 2026-11-04
 0.0.0.0 hilfsmittilspezialisten.com # 2026-11-04
-0.0.0.0 hillobello.shop # 2026-11-04
 0.0.0.0 hillomoonshop.com # 2026-11-04
 0.0.0.0 himmonyambiente.com # 2026-11-04
 0.0.0.0 himpamed.com # 2026-11-04
@@ -30431,6 +30431,33 @@
 0.0.0.0 reinhard-hofegger.at # 2026-12-28
 0.0.0.0 silbarkrift.com # 2026-12-28
 0.0.0.0 wzcmmnxr.shop # 2026-12-28
+0.0.0.0 antiquarkauf.com # 2026-12-29
+0.0.0.0 autogarten.store # 2026-12-29
+0.0.0.0 avenloft.shop # 2026-12-29
+0.0.0.0 bestlearn.sifester.click # 2026-12-29
+0.0.0.0 boyostoys.store # 2026-12-29
+0.0.0.0 bremerholzkontor.com # 2026-12-29
+0.0.0.0 dieselrohre.com # 2026-12-29
+0.0.0.0 efguzh.shop # 2026-12-29
+0.0.0.0 fahrrad-perfektes.de # 2026-12-29
+0.0.0.0 furniturerus.store # 2026-12-29
+0.0.0.0 goldbraun.com # 2026-12-29
+0.0.0.0 hillobello.shop # 2026-12-29
+0.0.0.0 hovamelton.com # 2026-12-29
+0.0.0.0 hundeboxrueck.com # 2026-12-29
+0.0.0.0 klangpilot.com # 2026-12-29
+0.0.0.0 meintierwelt.com # 2026-12-29
+0.0.0.0 nikotinsalzshop.com # 2026-12-29
+0.0.0.0 pfotenraum.com # 2026-12-29
+0.0.0.0 rade-market.com # 2026-12-29
+0.0.0.0 reqaci.shop # 2026-12-29
+0.0.0.0 schnuffelnase.com # 2026-12-29
+0.0.0.0 sportzubehoerwelt.com # 2026-12-29
+0.0.0.0 sularvic.com # 2026-12-29
+0.0.0.0 uniqlo-austria.at # 2026-12-29
+0.0.0.0 wassirkontor.com # 2026-12-29
+0.0.0.0 weissenfelsreisegepaeck.shop # 2026-12-29
+0.0.0.0 woodvelt.com # 2026-12-29
 
 # Problematische Shops
 0.0.0.0 floryday.com # 2019-09-10
@@ -38390,7 +38417,6 @@
 0.0.0.0 sheshair.de # 2026-11-27
 0.0.0.0 warmearnest.com # 2026-11-27
 0.0.0.0 bayernmanufaktur.de # 2026-11-30
-0.0.0.0 d1beiu9outqwje.cloudfront.net # 2026-11-30
 0.0.0.0 kalmm.de # 2026-11-30
 0.0.0.0 lefaya.de # 2026-11-30
 0.0.0.0 merrinford.com # 2026-11-30
@@ -38506,6 +38532,11 @@
 0.0.0.0 pfotalia.de # 2026-12-28
 0.0.0.0 vectometa.com # 2026-12-28
 0.0.0.0 westfeldberlin.com # 2026-12-28
+0.0.0.0 anwaltinaktionoesterreich.com # 2026-12-29
+0.0.0.0 d1beiu9outqwje.cloudfront.net # 2026-12-29
+0.0.0.0 holler-hof.com # 2026-12-29
+0.0.0.0 stuttgart-meyer.com # 2026-12-29
+0.0.0.0 valerievallotton.com # 2026-12-29
 
 # Automatisierte Warnungen
 0.0.0.0 advancedsolutionsdisplay.com # 2025-10-30
@@ -39142,6 +39173,9 @@
 0.0.0.0 tracecheck.com # 2026-12-22
 0.0.0.0 transcribe.org # 2026-12-22
 0.0.0.0 yourtests.com # 2026-12-22
+0.0.0.0 infochecker.com # 2026-12-29
+0.0.0.0 lasta-app.com # 2026-12-29
+0.0.0.0 lasta.app # 2026-12-29
 
 # Betrügerische Jobangebote
 0.0.0.0 sugex.at # 2021-01-04
@@ -39926,6 +39960,7 @@
 0.0.0.0 jointhevibe.online # 2026-12-23
 0.0.0.0 chaletwelt.com # 2026-12-28
 0.0.0.0 eurorest.net # 2026-12-28
+0.0.0.0 skyplanner24.com # 2026-12-29
 
 # Anwaltskanzleien
 0.0.0.0 folger-kollegen.com # 2025-11-04
@@ -40177,6 +40212,7 @@
 0.0.0.0 kanzlei-rinke.net # 2026-12-22
 0.0.0.0 rechtsbotschaft.de # 2026-12-28
 0.0.0.0 wpsg-experts.de # 2026-12-28
+0.0.0.0 affordlaw.net # 2026-12-29
 
 # Speditionen
 0.0.0.0 daniadirectlogs.com # 2021-01-11
