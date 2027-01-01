@@ -2044,6 +2044,7 @@
 0.0.0.0 servicevrbdat.com # 2026-12-28
 0.0.0.0 truly9-labore37.cfd # 2026-12-28
 0.0.0.0 botxgrok.com # 2026-12-29
+0.0.0.0 kainachtal.com # 2026-12-30
 
 # Betrügerische Shops
 0.0.0.0 valepina.de # 2021-01-12
@@ -24042,7 +24043,6 @@
 0.0.0.0 halloweenwelt.com # 2025-12-20
 0.0.0.0 haustier-de.com # 2025-12-20
 0.0.0.0 heimspeichern.com # 2025-12-20
-0.0.0.0 heimvibe.com # 2025-12-20
 0.0.0.0 heimwerkende.de # 2025-12-20
 0.0.0.0 heimwerkzeugesde.com # 2025-12-20
 0.0.0.0 herrenmodestore.com # 2025-12-20
@@ -30458,6 +30458,18 @@
 0.0.0.0 wassirkontor.com # 2026-12-29
 0.0.0.0 weissenfelsreisegepaeck.shop # 2026-12-29
 0.0.0.0 woodvelt.com # 2026-12-29
+0.0.0.0 brennholz-saeufferer-shop.de # 2026-12-30
+0.0.0.0 cemira.shop # 2026-12-30
+0.0.0.0 dachcamp.shop # 2026-12-30
+0.0.0.0 jadrelzena.com # 2026-12-30
+0.0.0.0 mobileakku.com # 2026-12-30
+0.0.0.0 polygor.de # 2026-12-30
+0.0.0.0 punchfitco.store # 2026-12-30
+0.0.0.0 safetyundwork.com # 2026-12-30
+0.0.0.0 saugerauto.com # 2026-12-30
+0.0.0.0 schrauberp.com # 2026-12-30
+0.0.0.0 treubiss.shop # 2026-12-30
+0.0.0.0 trustytime.me # 2026-12-30
 
 # Problematische Shops
 0.0.0.0 floryday.com # 2019-09-10
@@ -38537,6 +38549,8 @@
 0.0.0.0 holler-hof.com # 2026-12-29
 0.0.0.0 stuttgart-meyer.com # 2026-12-29
 0.0.0.0 valerievallotton.com # 2026-12-29
+0.0.0.0 dexx.umxkiv.shop # 2026-12-30
+0.0.0.0 kuzvdlc.com # 2026-12-30
 
 # Automatisierte Warnungen
 0.0.0.0 advancedsolutionsdisplay.com # 2025-10-30
@@ -39176,6 +39190,7 @@
 0.0.0.0 infochecker.com # 2026-12-29
 0.0.0.0 lasta-app.com # 2026-12-29
 0.0.0.0 lasta.app # 2026-12-29
+0.0.0.0 chatmodel.ai # 2026-12-30
 
 # Betrügerische Jobangebote
 0.0.0.0 sugex.at # 2021-01-04
@@ -39807,6 +39822,7 @@
 0.0.0.0 elektriker.kokey.at # 2026-12-07
 0.0.0.0 elektriker.gp-technik.com # 2026-12-11
 0.0.0.0 installateur-koke.at # 2026-12-11
+0.0.0.0 pfeifferundrohde.com # 2026-12-30
 
 # Urlaubsbuchung
 0.0.0.0 reiseweltat6.wixsite.com # 2021-03-05
@@ -40570,4 +40586,5 @@
 0.0.0.0 fzwh.at # 2026-10-12
 0.0.0.0 lumieretravels.com # 2026-10-22
 0.0.0.0 tress-immo.com # 2026-11-05
+0.0.0.0 browse-real-estate.com # 2026-12-30
 
