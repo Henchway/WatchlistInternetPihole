@@ -38862,7 +38862,8 @@
 0.0.0.0 finanzonline-bmf-gv.st # 2026-12-23
 0.0.0.0 elasticky.shop # 2026-12-24
 0.0.0.0 gastroausrustung.com # 2026-12-24
-0.0.0.0 vitalwelt-apotheken.de:80 # 2026-12-24
+0.0.0.0 carpfishinggearshop.com # 2026-12-31
+0.0.0.0 vitalwelt-apotheken.de:80 # 2026-12-31
 
 # Abo-Fallen
 0.0.0.0 gamecityz.com # 2022-01-02
